@@ -7,7 +7,7 @@ I am a final-year Software Engineering student at **FPT University** (GPA: 3.4/4
 - 🔭 **Featured Product:** Creator of **[MockMate](https://mock-mate.app/)** — an AI-powered mock interview simulator.
 - 💼 **Experience:** Former .NET Developer Intern @ **FPT Software Da Nang**.
 - 🌱 **Core Focus:** 3-Layer Architecture, Repository & Unit of Work Patterns, SignalR, Docker, and AI API Integration.
-- 🏆 **Achievements:** 5x Excellent Student Award .
+- 🏆 **Achievements:** 5x Excellent Student Award.
 - 📫 **Reach me at:** [quan241004@gmail.com](mailto:quan241004@gmail.com)
 
 ---
@@ -53,7 +53,12 @@ I am a final-year Software Engineering student at **FPT University** (GPA: 3.4/4
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Activity & Streak
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hongquandt&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&v=1)](https://github.com/hongquandt)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=hongquandt&layout=compact&langs_count=6&theme=tokyonight&v=1)](https://github.com/hongquandt)
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=hongquandt&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
+</p>
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hongquandt&theme=tokyo-night&hide_border=true)](https://github.com/hongquandt)
