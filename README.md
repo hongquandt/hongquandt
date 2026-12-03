@@ -61,4 +61,8 @@ I am a final-year Software Engineering student at **FPT University** (GPA: 3.4/4
   </a>
 </p>
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hongquandt&theme=tokyo-night&hide_border=true)](https://github.com/hongquandt)
+<p align="center">
+  <a href="https://github.com/hongquandt">
+    <img src="https://ghchart.rshah.org/7aa2f7/hongquandt" alt="Hong Quan's GitHub Contribution Graph" />
+  </a>
+</p>
