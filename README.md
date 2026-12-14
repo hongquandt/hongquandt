@@ -5,9 +5,9 @@
 I am a final-year Software Engineering student at **FPT University** (GPA: 3.4/4.0) with hands-on internship experience at **FPT Software Da Nang**. I specialize in building robust backend systems using **C# / ASP.NET Core** and responsive front-ends with **ReactJS**, adhering to Clean Architecture and SOLID principles.
 
 - 🔭 **Featured Product:** Creator of **[MockMate](https://mock-mate.app/)** — an AI-powered mock interview simulator.
-- 💼 **Experience:** Former .NET Developer Intern @ **FPT Software Da Nang**.
+- 💼 **Experience:** Former .NET Developer Intern @ **FPT Software Da Nang** **EM&AI** .
 - 🌱 **Core Focus:** 3-Layer Architecture, Repository & Unit of Work Patterns, SignalR, Docker, and AI API Integration.
-- 🏆 **Achievements:** 5x Excellent Student Award.
+- 🏆 **Achievements:** 7x Excellent Student Award.
 - 📫 **Reach me at:** [quan241004@gmail.com](mailto:quan241004@gmail.com)
 
 ---
@@ -46,13 +46,13 @@ I am a final-year Software Engineering student at **FPT University** (GPA: 3.4/4
 
 ### 🌟 Featured Projects
 
-| Project | Description | Tech Stack | Live Demo |
+| Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **[ReTrack (Capstone)](https://github.com/Giahensum/Capstone-Retrack-SE-44)** | Smart scrap collection & recycling management platform featuring automated B2C/B2B pickup workflows, depot & transport coordination, CI/CD pipelines, and an integrated PyTorch computer-vision service for multi-class garbage classification. | `ASP.NET Core` `React` `PyTorch` `Python` `Docker` `GitHub Actions` | [Repo Link](https://github.com/Giahensum/Capstone-Retrack-SE-44) |https://retrack.ksource.online/|
 | **[MockMate](https://github.com/hongquandt/MockMate)** | AI interview simulator with PDF resume parsing, real-time TTS/STT, webcam emotion recognition, and PayOS VietQR webhook integration. | `ASP.NET Core` `React` `PostgreSQL` `Gemini AI` `Docker` | [mock-mate.app](https://mock-mate.app/) |
-| **[LearnMate](https://github.com/winhtuan/learnmate)** | Online learning & tutor booking platform featuring real-time chat via SignalR, scheduling, and automated grading workflows. | `ASP.NET Core` `Blazor` `SignalR` `EF Core` `Docker` | *Repo Link* |
+| **[LearnMate](https://github.com/winhtuan/learnmate)** | Online learning & tutor booking platform featuring real-time chat via SignalR, scheduling, and automated grading workflows. | `ASP.NET Core` `Blazor` `SignalR` `EF Core` `Docker` | [Repo Link](https://github.com/winhtuan/learnmate) |
 
 ---
-
 ### 📊 GitHub Activity & Streak
 
 <p align="center">
