@@ -5,7 +5,7 @@
 I am a final-year Software Engineering student at **FPT University** (GPA: 3.4/4.0) with hands-on internship experience at **FPT Software Da Nang**. I specialize in building robust backend systems using **C# / ASP.NET Core** and responsive front-ends with **ReactJS**, adhering to Clean Architecture and SOLID principles.
 
 - 🔭 **Featured Product:** Creator of **[MockMate](https://mock-mate.app/)** — an AI-powered mock interview simulator.
-- 💼 **Experience:** Former .NET Developer Intern @ **FPT Software Da Nang**      **EM&AI VA_NextGen(promt engineer)** .
+- 💼 **Experience:** Former .NET Developer Intern @ **FPT Software Da Nang**      **|| EM&AI VA_NextGen(promt engineer)** .
 - 🌱 **Core Focus:** 3-Layer Architecture, Repository & Unit of Work Patterns, SignalR, Docker, and AI API Integration.
 - 🏆 **Achievements:** 7x Excellent Student Award.
 - 📫 **Reach me at:** [quan241004@gmail.com](mailto:quan241004@gmail.com)
