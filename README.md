@@ -14,6 +14,35 @@ I build APIs with **C# and ASP.NET Core** and responsive interfaces with **React
 - **FPT Software Da Nang** · Former .NET Developer Intern
 - **EM&AI VA_NextGen** · Prompt engineering
 
+## Engineering stack
+
+### ⚙️ Backend
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-4338CA?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/ASP.NET_Core-4338CA?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core">
+  <img src="https://img.shields.io/badge/Java-9A3412?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/EF_Core-4338CA?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="Entity Framework Core">
+  <img src="https://img.shields.io/badge/SignalR-4338CA?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="SignalR">
+</p>
+
+Clean Architecture, SOLID, and 3-layer architecture. Repository and Unit of Work for data access, with JWT and AI API integration.
+
+### 🎨 Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/React-075985?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/JavaScript-075985?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Blazor-075985?style=for-the-badge&amp;logo=blazor&amp;logoColor=white" alt="Blazor">
+  <img src="https://img.shields.io/badge/Vite-075985?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-075985?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+</p>
+
+Responsive interfaces in React and Blazor, with real-time features powered by SignalR.
+
+**Data** · PostgreSQL, SQL Server, Redis  
+**Delivery** · Docker, GitHub Actions, Azure
+
 ## Selected work
 
 ### MockMate · AI interview simulator
@@ -39,20 +68,6 @@ An online learning and tutor booking platform with scheduling, real-time chat th
 `ASP.NET Core` · `Blazor` · `SignalR` · `EF Core` · `Docker`
 
 [Source code →](https://github.com/winhtuan/learnmate)
-
-## Engineering stack
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-0969DA?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
-</p>
-
-**Architecture** · Clean Architecture, SOLID, layered architecture, Repository and Unit of Work  
-**Backend & data** · EF Core, SignalR, JWT, SQL Server, Redis, AI API integration  
-**Frontend & delivery** · JavaScript, Blazor, Vite, Tailwind CSS, GitHub Actions, Azure
 
 ## GitHub activity
 
