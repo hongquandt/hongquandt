@@ -88,3 +88,7 @@ An online learning and tutor booking platform with scheduling, real-time chat th
     </picture>
   </a>
 </p>
+
+<p align="center">
+  <img width="720" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=108&amp;color=0:070D19,55:10254A,100:1D4ED8" alt="">
+</p>
