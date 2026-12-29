@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="720" src="https://capsule-render.vercel.app/api?type=rounded&amp;height=210&amp;section=header&amp;color=0:070D19,55:10254A,100:1D4ED8&amp;text=PHAM%20HONG%20QUAN&amp;fontColor=F8FAFC&amp;fontSize=68&amp;fontAlignY=42&amp;desc=ASP.NET%20CORE%20%20%2B%20%20REACT%20%20%7C%20%20FULL-STACK%20ENGINEER&amp;descSize=26&amp;descAlignY=70" alt="Pham Hong Quan — Full-Stack Software Engineer">
+  <img width="720" src="https://capsule-render.vercel.app/api?type=rounded&amp;height=210&amp;section=header&amp;color=0:070D19,55:10254A,100:1D4ED8&amp;text=PHAM%20HONG%20QUAN&amp;fontColor=F8FAFC&amp;fontSize=68&amp;fontAlignY=42&amp;desc=%20%20%7C%20%20FULL-STACK%20ENGINEER&amp;descSize=26&amp;descAlignY=70" alt="Pham Hong Quan — Full-Stack Software Engineer">
 </p>
 
 <p align="center">
