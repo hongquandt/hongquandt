@@ -12,7 +12,7 @@ I build APIs with **C# and ASP.NET Core** and responsive interfaces with **React
 
 - **FPT University** · Final-year Software Engineering student · **3.4/4.0 GPA** · **7× Excellent Student Award**
 - **FPT Software Da Nang** · Former .NET Developer Intern
-- **EM&AI VA_NextGen** · Prompt engineering
+- **EM&AI VA_NextGen** · Prompt Engineering/Full Stack Engineering
 
 ## Engineering stack
 
