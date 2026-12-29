@@ -56,8 +56,20 @@ I am a final-year Software Engineering student at **FPT University** (GPA: 3.4/4
 ### 📊 GitHub Activity & Streak
 
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=hongquandt&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/hongquandt?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hongquandt&amp;days=31&amp;height=280&amp;radius=12&amp;area=true&amp;hide_border=true&amp;bg_color=0D1117&amp;color=E6EDF3&amp;line=58A6FF&amp;point=79C0FF&amp;area_color=1F6FEB&amp;custom_title=Contributions%20over%20the%20last%2031%20days">
+      <img width="720" alt="GitHub contributions over the last 31 days" src="https://github-readme-activity-graph.vercel.app/graph?username=hongquandt&amp;days=31&amp;height=280&amp;radius=12&amp;area=true&amp;hide_border=true&amp;bg_color=F6F8FA&amp;color=1F2328&amp;line=0969DA&amp;point=0550AE&amp;area_color=54AEFF&amp;custom_title=Contributions%20over%20the%20last%2031%20days">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hongquandt?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=hongquandt&amp;mode=daily&amp;timezone=Asia%2FHo_Chi_Minh&amp;card_width=720&amp;border_radius=12&amp;hide_border=true&amp;disable_animations=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=58A6FF&amp;fire=79C0FF&amp;currStreakNum=E6EDF3&amp;currStreakLabel=79C0FF&amp;sideNums=E6EDF3&amp;sideLabels=E6EDF3&amp;dates=9BA7B4">
+      <img width="720" alt="Total GitHub contributions, current daily streak, and longest daily streak" src="https://streak-stats.demolab.com/?user=hongquandt&amp;mode=daily&amp;timezone=Asia%2FHo_Chi_Minh&amp;card_width=720&amp;border_radius=12&amp;hide_border=true&amp;disable_animations=true&amp;background=F6F8FA&amp;stroke=D0D7DE&amp;ring=0969DA&amp;fire=0550AE&amp;currStreakNum=1F2328&amp;currStreakLabel=0550AE&amp;sideNums=1F2328&amp;sideLabels=1F2328&amp;dates=57606A">
+    </picture>
   </a>
 </p>
 
